@@ -1,0 +1,75 @@
+
+[
+  {
+
+    "Name": "iPhone 15 Pro",
+    "Description": "Apple iPhone 15 Pro with 256GB storage and A17 Pro chip.",
+    "Price": 45000.00,
+    "PictureUrl": "images/iphone-15-pro.jpg",
+    "CategoryId": 1,
+    "BrandId": 1
+  },
+  {
+
+    "Name": "Samsung Galaxy S24",
+    "Description": "Samsung Galaxy S24 with 256GB storage and AMOLED display.",
+    "Price": 38000.00,
+    "PictureUrl": "images/galaxy-s24.jpg",
+    "CategoryId": 1,
+    "BrandId": 2
+  },
+  {
+
+    "Name": "MacBook Air M3",
+    "Description": "Apple MacBook Air with M3 chip, 16GB RAM and 512GB SSD.",
+    "Price": 65000.00,
+    "PictureUrl": "images/macbook-air-m3.jpg",
+    "CategoryId": 2,
+    "BrandId": 1
+  },
+  {
+
+    "Name": "Dell XPS 15",
+    "Description": "Dell XPS laptop with Intel Core i7 and 16GB RAM.",
+    "Price": 72000.00,
+    "PictureUrl": "images/dell-xps-15.jpg",
+    "CategoryId": 2,
+    "BrandId": 3
+  },
+  {
+
+    "Name": "Sony WH-1000XM5",
+    "Description": "Wireless noise cancelling headphones with premium sound.",
+    "Price": 15000.00,
+    "PictureUrl": "images/sony-wh1000xm5.jpg",
+    "CategoryId": 3,
+    "BrandId": 4
+  },
+  {
+
+    "Name": "Apple AirPods Pro 2",
+    "Description": "Wireless earbuds with active noise cancellation.",
+    "Price": 12000.00,
+    "PictureUrl": "images/airpods-pro-2.jpg",
+    "CategoryId": 3,
+    "BrandId": 1
+  },
+  {
+
+    "Name": "Samsung Galaxy Tab S9",
+    "Description": "Samsung tablet with AMOLED display and S Pen.",
+    "Price": 29000.00,
+    "PictureUrl": "images/galaxy-tab-s9.jpg",
+    "CategoryId": 4,
+    "BrandId": 2
+  },
+  {
+
+    "Name": "Dell UltraSharp Monitor",
+    "Description": "27-inch 4K professional monitor.",
+    "Price": 22000.00,
+    "PictureUrl": "images/dell-monitor.jpg",
+    "CategoryId": 4,
+    "BrandId": 3
+  }
+]
